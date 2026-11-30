@@ -1,0 +1,26 @@
+Holonet: proprietary licence
+Copyright (c) 2026 WJ812. All rights reserved.
+
+1. Permission. You may download the Holonet app from this repository's Releases page, install it on
+   devices you own or control, and use it for your own personal, non-commercial purposes.
+
+2. You may not, in whole or in part, and without prior written permission from the copyright holder:
+   a. copy, re-upload, share, mirror or otherwise redistribute the app or any file from this repository
+      (point people to this repository instead);
+   b. modify, translate, adapt or create derivative works of the app, its design, its artwork or its text;
+   c. decompile, disassemble or reverse-engineer the app, except to the extent applicable law expressly
+      permits this despite this limitation;
+   d. sell, rent, lend or sublicense the app, or use it or its design in any other product;
+   e. remove or alter this licence or any copyright or attribution notice.
+
+3. Third-party components. The app includes open-source components (listed in THIRD_PARTY_NOTICES.md).
+   Each of those is licensed to you under its own licence, which this licence does not restrict.
+
+4. No warranty. The app is provided "as is", without warranty of any kind. The copyright holder is not
+   liable for any claim, damages or other liability arising from the app or its use, including missed
+   reminders, incorrect averages or data loss. Keep your own records for anything that matters.
+
+5. Termination. Your permission ends automatically if you break these terms; you must then delete the app.
+
+Star Wars names used in the app are trademarks of their respective owners; this is a personal,
+non-commercial fan project with no affiliation.
